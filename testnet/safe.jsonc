@@ -1,0 +1,30 @@
+{
+    "name": "Safe",
+    "description": "Multisig security for your onchain assets",
+    "live": true,
+    "categories": ["Infra::Wallet"],
+    // Safe makes multiple deployments. see https://github.com/safe-global/safe-deployments
+    // v1.5.0 canonical
+    "addresses": {
+        "CompatibilityFallbackHandler_v1_5_0": "0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4",
+        "CreateCall_v1_5_0": "0x2Ef5ECfbea521449E4De05EDB1ce63B75eDA90B4",
+        "ExtensibleFallbackHandler_v1_5_0": "0x85a8ca358D388530ad0fB95D0cb89Dd44Fc242c3",
+        "MultiSend_v1_5_0": "0x218543288004CD07832472D464648173c77D7eB7",
+        "MultiSendCallOnly_v1_5_0": "0xA83c336B20401Af773B6219BA5027174338D1836",
+        "Safe_v1_5_0": "0xFf51A5898e281Db6DfC7855790607438dF2ca44b",
+        "SafeL2_v1_5_0": "0xEdd160fEBBD92E350D4D398fb636302fccd67C7e",
+        "SafeMigration_v1_5_0": "0x6439e7ABD8Bb915A5263094784C5CF561c4172AC",
+        "SafeProxyFactory_v1_5_0": "0x14F2982D601c9458F93bd70B218933A6f8165e7b",
+        "SafeToL2Setup_v1_5_0": "0x900C7589200010D6C6eCaaE5B06EBe653bc2D82a",
+        "SignMessageLib_v1_5_0": "0x4FfeF8222648872B3dE295Ba1e49110E61f5b5aa",
+        "SimulateTxAccessor_v1_5_0": "0x07EfA797c55B5DdE3698d876b277aBb6B893654C",
+        "TokenCallbackHandler_v1_5_0": "0x54e86d004d71a8D2112ec75FaCE57D730b0433F3"
+    },
+    "links": {
+        "project": "https://safe.global/",
+        "twitter": "https://x.com/safe",
+        "github": "https://github.com/safe-global",
+        "docs": "https://docs.safe.global/",
+        "deployment_pr_v1_5_0": "https://github.com/safe-global/safe-deployments/pull/1621"
+    }
+}
