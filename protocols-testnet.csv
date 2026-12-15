@@ -110,6 +110,19 @@ Canonical Contracts,Infra,Other,ZoltuDeterministicDeploymentProxy,0x7a0d94f55792
 Canonical Contracts,Infra,Other,x402BatchSettlement,0x4020074e9df2ce1dee5a9c1b5c3f541d02a10003,Infra::Other
 TACEO Merces,Infra,Privacy / Encryption,IdRegistry,0x3cae9f1934b9079212531673cafc070a2e44bdc8,Infra::Privacy / Encryption
 TACEO Merces,Infra,Privacy / Encryption,Merces,0x654d4c73473e060a1de5888fab34bcb41af073cf,Infra::Privacy / Encryption
+Safe,Infra,Wallet,CompatibilityFallbackHandler_v1_5_0,0x3efcbb83a4a7afcb4f68d501e2c2203a38be77f4,Infra::Wallet
+Safe,Infra,Wallet,CreateCall_v1_5_0,0x2ef5ecfbea521449e4de05edb1ce63b75eda90b4,Infra::Wallet
+Safe,Infra,Wallet,ExtensibleFallbackHandler_v1_5_0,0x85a8ca358d388530ad0fb95d0cb89dd44fc242c3,Infra::Wallet
+Safe,Infra,Wallet,MultiSendCallOnly_v1_5_0,0xa83c336b20401af773b6219ba5027174338d1836,Infra::Wallet
+Safe,Infra,Wallet,MultiSend_v1_5_0,0x218543288004cd07832472d464648173c77d7eb7,Infra::Wallet
+Safe,Infra,Wallet,SafeL2_v1_5_0,0xedd160febbd92e350d4d398fb636302fccd67c7e,Infra::Wallet
+Safe,Infra,Wallet,SafeMigration_v1_5_0,0x6439e7abd8bb915a5263094784c5cf561c4172ac,Infra::Wallet
+Safe,Infra,Wallet,SafeProxyFactory_v1_5_0,0x14f2982d601c9458f93bd70b218933a6f8165e7b,Infra::Wallet
+Safe,Infra,Wallet,SafeToL2Setup_v1_5_0,0x900c7589200010d6c6ecaae5b06ebe653bc2d82a,Infra::Wallet
+Safe,Infra,Wallet,Safe_v1_5_0,0xff51a5898e281db6dfc7855790607438df2ca44b,Infra::Wallet
+Safe,Infra,Wallet,SignMessageLib_v1_5_0,0x4ffef8222648872b3de295ba1e49110e61f5b5aa,Infra::Wallet
+Safe,Infra,Wallet,SimulateTxAccessor_v1_5_0,0x07efa797c55b5dde3698d876b277abb6b893654c,Infra::Wallet
+Safe,Infra,Wallet,TokenCallbackHandler_v1_5_0,0x54e86d004d71a8d2112ec75face57d730b0433f3,Infra::Wallet
 Lootify,NFT,Infrastructure,default,0xe5d182811315fcb4f402fb5ae97b54a06877e4f1,NFT::Infrastructure
 PingMe,Payments,Neobanks,CryptoDrop,0x3de0e31a0a9d885bf98ea1512188e06f70d507b2,Payments::Neobanks
 PingMe,Payments,Neobanks,Forwarder,0x2a217b43b138e36979f59999776585ed6bb27542,Payments::Neobanks
