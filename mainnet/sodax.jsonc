@@ -1,0 +1,13 @@
+{
+    "name": "SODAX",
+    "description": "Cross-network trades across 26+ networks, including Monad, through the SODAX API. MON and USDC on Monad are live SODAX trade tokens.",
+    "live": true,
+    "categories": ["DeFi::Intents", "DeFi::Cross Chain"],
+    "addresses": {},
+    "links": {
+        "project": "https://sodax.com",
+        "twitter": "https://x.com/gosodax",
+        "github": "https://github.com/gosodax",
+        "docs": "https://docs.sodax.com"
+    }
+}
