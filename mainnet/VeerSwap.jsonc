@@ -1,0 +1,14 @@
+{
+  "name": "VeerSwap",
+  "description": "Non-custodial cross-chain crypto swap service supporting 70+ blockchains and 300+ assets with no wallet connection, no sign-up, and no ERC-20 token approvals.",
+  "live": true,
+  "categories": [
+    "DeFi::Cross Chain"
+  ],
+  "addresses": {},
+  "links": {
+    "project": "https://veerswap.com/",
+    "docs": "https://veerswap.com/openapi.json",
+    "github": "https://github.com/naonao7k7k-cloud"
+  }
+}
