@@ -10,17 +10,22 @@ concurrency:
   group: generate-aggregates
   cancel-in-progress: true
 
+permissions: {}
+
 jobs:
   generate-csv:
+    # Runs dependencies and scripts, so it gets no access to the PR bot App: any
+    # code in a job with id-token: write can request the App's token.
     runs-on: ubuntu-latest
 
     permissions:
       contents: read
-      id-token: write
 
     steps:
       - name: Checkout code
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
@@ -30,10 +35,12 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
         with:
-          enable-cache: true
+          version: "0.14.0"
+          checksum: "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+          enable-cache: false # do not run code restored from other jobs' caches
 
       - name: Install dependencies
-        run: uv sync
+        run: uv sync --locked
 
       - name: Run script (testnet)
         run: |
@@ -45,6 +52,49 @@ jobs:
           source .venv/bin/activate
           python scripts/ProtocolsTable.py --network mainnet
 
+      - name: Upload generated files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: generated
+          path: |
+            protocols-mainnet.csv
+            protocols-mainnet.json
+            protocols-testnet.csv
+            protocols-testnet.json
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 1
+
+  open-pr:
+    needs: generate-csv
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      id-token: write # exchanged for the PR bot App token
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+
+      - name: Download generated files
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: generated
+          path: ${{ runner.temp }}/generated
+
+      # The artifact comes from the less trusted build job. Copy only the expected
+      # files out of it, so it cannot replace the action or anything else run here.
+      - name: Copy generated files into the checkout
+        run: |
+          for f in protocols-mainnet.csv protocols-mainnet.json protocols-testnet.csv protocols-testnet.json; do
+            src="$RUNNER_TEMP/generated/$f"
+            if [ -L "$src" ] || [ ! -f "$src" ]; then echo "::error::missing or invalid $f"; exit 1; fi
+            cp "$src" "$f"
+          done
+
+      # The org does not let GITHUB_TOKEN open PRs. This short-lived App token does,
+      # and PRs opened with it trigger CI. Authenticates through OIDC: no stored key.
       - name: Create PR bot token
         id: app-token
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
