@@ -1,0 +1,15 @@
+{
+    "name": "Bitpont",
+    "description": "Bitpont is a trading interface for wallet-signed token swaps on Monad. It uses KyberSwap for swap routing and lets users compare bridge routes to and from Monad.",
+    "live": true,
+    "categories": [
+        "DeFi::Trading Interfaces"
+    ],
+    // The interface routes through existing protocols. No Bitpont-owned contracts are included in this entry.
+    "addresses": {},
+    "links": {
+        "project": "https://www.bitpont.com/swap/monad/",
+        "github": "https://github.com/bitpont/bitpont",
+        "docs": "https://www.bitpont.com/developers/api-reference/"
+    }
+}
