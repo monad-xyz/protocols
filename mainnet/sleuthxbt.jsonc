@@ -1,0 +1,16 @@
+{
+    "name": "SleuthXBT",
+    "description": "Onchain data for AI agents in plain English: token safety checks, holder breakdowns, wallet funding trails, Hyperliquid positions and perp funding rates. Runs its own nodes and indexers, Monad included, with a REST API and a remote MCP server.",
+    "live": true,
+    "categories": [
+        "Infra::Analytics",
+        "AI::Data"
+    ],
+    "addresses": {},
+    "links": {
+        "project": "https://sleuthxbt.com",
+        "twitter": "https://x.com/SleuthXBTcom",
+        "github": "https://github.com/mfti-star/sleuthxbt-mcp",
+        "docs": "https://sleuthxbt.com/docs"
+    }
+}
