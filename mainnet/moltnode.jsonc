@@ -1,6 +1,6 @@
 {
   "name": "MoltNode",
-  "description": "MoltNode by Chord is a keyless multi-chain JSON-RPC gateway: one URL per chain (Monad: https://moltnode.ag/monad), no API key, automatic failover across upstream providers. 31 chains, plus a hosted MCP server (https://moltnode.ag/mcp) so AI agents can read chain state.",
+  "description": "MoltNode by Chord is a keyless multi-chain JSON-RPC gateway: one URL per chain (Monad: https://moltnode.ag/monad), no API key, automatic failover across upstream providers. It serves many chains and has a hosted MCP server (https://moltnode.ag/mcp) so AI agents can read chain state.",
   "live": true,
   "categories": [
     "Infra::RPC",
