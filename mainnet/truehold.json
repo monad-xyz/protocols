@@ -1,0 +1,14 @@
+{
+    "name": "TrueHold",
+    "description": "Portfolio tracker that reads a Monad wallet from its public 0x address: MON, tokens, DeFi positions and NFTs, shown next to the holder's other chains and exchange accounts.",
+    "live": true,
+    "categories": [
+        "Infra::Analytics"
+    ],
+    "addresses": {},
+    "links": {
+        "project": "https://www.truehold.xyz/track/monad",
+        "github": "https://github.com/trueholdxyz",
+        "docs": "https://www.truehold.xyz/help"
+    }
+}
